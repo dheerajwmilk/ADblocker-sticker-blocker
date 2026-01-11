@@ -1,17 +1,3 @@
-# Adblocker Detection Blocker
-
-A browser extension that automatically removes "Adblocker detected" messages and popups from websites.
-
-## How It Works
-
-This extension scans web pages for elements that contain adblocker detection keywords (like "adblocker", "ad blocker", "disable adblock", etc.) in their:
-- Text content
-- CSS class names
-- Element IDs
-- Data attributes
-
-When such elements are found, they are automatically removed or hidden from the page.
-
 ## Installation
 
 ### Brave Browser
